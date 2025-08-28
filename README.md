@@ -1,4 +1,4 @@
-# InputFixer 專案 README
+# InputFixer
 
 ## 專案簡介
 
